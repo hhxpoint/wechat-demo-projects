@@ -116,3 +116,12 @@ wechat-demo-projects/
 - 仓库整理与文档：MIT
 - 官方飞机大战模板：版权归腾讯/微信官方
 - Vant Weapp：MIT，版权归有赞
+
+<!-- project-chart:start -->
+
+## Project Composition
+
+<a href="assets/project-composition.svg"><img src="assets/project-composition.svg" alt="File type composition of hhxpoint/wechat-demo-projects" width="100%"></a>
+
+<sub>598 files by type · snapshot 2026-12-02</sub>
+<!-- project-chart:end -->
