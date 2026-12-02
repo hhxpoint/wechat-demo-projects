@@ -111,12 +111,6 @@ wechat-demo-projects/
 - **Vant 组件构建失败**：在开发者工具中执行「工具 → 构建 npm」。
 - **素材版权**：模板/素材版权归腾讯/有赞/原作者；二次开发请保留来源说明。
 
-## 许可与来源
-
-- 仓库整理与文档：MIT
-- 官方飞机大战模板：版权归腾讯/微信官方
-- Vant Weapp：MIT，版权归有赞
-
 <!-- project-chart:start -->
 
 ## Project Composition
@@ -125,3 +119,10 @@ wechat-demo-projects/
 
 <sub>598 files by type · snapshot 2026-12-02</sub>
 <!-- project-chart:end -->
+
+## 许可与来源
+
+- 仓库整理与文档：MIT
+- 官方飞机大战模板：版权归腾讯/微信官方
+- Vant Weapp：MIT，版权归有赞
+
